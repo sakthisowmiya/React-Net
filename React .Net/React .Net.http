@@ -1,0 +1,6 @@
+@React_.Net_HostAddress = http://localhost:5191
+
+GET {{React_.Net_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
